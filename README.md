@@ -1,2 +1,1 @@
-# favourites-media-manager
-Open-source typescript media manager API
+Visit [Head & Heart](https://HeadandHeart.app) to see the successor project. 
